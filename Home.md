@@ -1,1 +1,7 @@
-https://github.com/1900016097AnditaDewiRinaldi/I-apotek/commit/3fb0b6f26b25671868f146a44c9adb725147d078
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/Etalase.png
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/First.png
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/Gudang.png
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/Homepage.png
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/Log%20in.png
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/Register.png
+https://github.com/1900016097AnditaDewiRinaldi/I-apotek/blob/master/Tampilan%20Inventori.png
